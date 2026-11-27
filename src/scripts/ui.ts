@@ -8,29 +8,7 @@ export function initIcons(): void {
 }
 
 export function initTypewriter(): void {
-  const typedElement = document.getElementById('typed');
-
-  if (!typedElement) return;
-
-  if (typeof Typed === 'undefined') {
-    typedElement.textContent = 'Web Developer & Full-Stack Developer';
-    return;
-  }
-
-  new Typed('#typed', {
-    strings: [
-      'Web Developer',
-      'Full-Stack Developer',
-      'Web Developer &amp; Full-Stack Developer'
-    ],
-    typeSpeed: 60,
-    backSpeed: 35,
-    backDelay: 1800,
-    startDelay: 400,
-    loop: true,
-    showCursor: true,
-    cursorChar: '|'
-  });
+  // Static badge used instead of typewriter to prevent layout shifts on mobile
 }
 
 export function initMobileNav(): void {

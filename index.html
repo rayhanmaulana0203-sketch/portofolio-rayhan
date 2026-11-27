@@ -12,7 +12,6 @@
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <script src="https://unpkg.com/lucide@latest"></script>
-    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
     <script src="https://cdn.tailwindcss.com"></script>
 
     <link rel="stylesheet" href="css/style.css?v=4">
@@ -62,13 +61,14 @@
                 Muhamad Rayhan Maulana
             </h1>
 
-            <h2 class="hero-sub font-semibold mb-6 flex flex-wrap items-center gap-x-2.5 gap-y-1">
-                <span>Mahasiswa Teknik Informatika</span>
-                <span class="text-zinc-500 font-normal select-none" aria-hidden="true">·</span>
-                <span class="hero-role-wrapper font-extrabold text-lime-400">
-                    <span id="typed" class="hero-role-badge">Web Developer</span>
-                </span>
-            </h2>
+            <div class="hero-sub font-semibold mb-6 flex flex-wrap items-center gap-2 sm:gap-3 text-base sm:text-lg text-gray-300">
+                <span class="hero-degree">Mahasiswa Teknik Informatika</span>
+                <span class="text-zinc-600 hidden sm:inline select-none" aria-hidden="true">•</span>
+                <div class="hero-role-pill">
+                    <span class="role-pill-dot" aria-hidden="true"></span>
+                    <span class="role-pill-text">Web &amp; Full-Stack Developer</span>
+                </div>
+            </div>
 
             <p class="hero-desc text-gray-400 max-w-2xl text-base md:text-lg mb-8 leading-relaxed">
                 Saya membangun halaman web yang cepat dimuat, mudah dinavigasi, dan nyaman dipakai di semua perangkat.

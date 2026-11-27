@@ -317,34 +317,52 @@
 }
 
 // ABOUT SECTION
-.hero-role-wrapper {
+// Hero Role Pill Badge
+.hero-role-pill {
   display: inline-flex;
   align-items: center;
-  min-height: 1.4em;
-  position: relative;
+  gap: 8px;
+  padding: 6px 14px;
+  background: rgba(180, 230, 72, 0.08);
+  border: 1px solid rgba(180, 230, 72, 0.28);
+  border-radius: 9999px;
+  box-shadow: 0 2px 12px rgba(180, 230, 72, 0.12), inset 0 0 12px rgba(180, 230, 72, 0.04);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  transition: transform $transition-default, border-color $transition-default, box-shadow $transition-default;
+
+  &:hover {
+    transform: translateY(-1px);
+    border-color: rgba(180, 230, 72, 0.5);
+    box-shadow: 0 4px 18px rgba(180, 230, 72, 0.22);
+  }
+
+  @include mobile {
+    padding: 5px 12px;
+  }
 }
 
-.hero-role-badge {
+.role-pill-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: $brand-lime;
+  box-shadow: 0 0 8px $brand-lime;
+  flex-shrink: 0;
   display: inline-block;
-  color: $brand-lime;
-  font-weight: 800;
-  letter-spacing: -0.01em;
-  text-shadow: 0 0 20px rgba(180, 230, 72, 0.35);
 }
 
-.typed-cursor {
-  color: $brand-lime;
+.role-pill-text {
+  font-size: 0.84rem;
   font-weight: 700;
-  font-size: 1.1em;
-  line-height: 1;
-  margin-left: 2px;
-  opacity: 1;
-  animation: typedBlink 0.8s infinite;
-}
+  color: $brand-lime;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
 
-@keyframes typedBlink {
-  0%, 100% { opacity: 1; }
-  50% { opacity: 0; }
+  @include mobile {
+    font-size: 0.78rem;
+    white-space: normal;
+  }
 }
 
 .about-photo-card {
