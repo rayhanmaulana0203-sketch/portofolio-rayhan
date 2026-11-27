@@ -13,20 +13,23 @@ export function initTypewriter(): void {
   if (!typedElement) return;
 
   if (typeof Typed === 'undefined') {
-    typedElement.textContent = 'Web Developer.';
+    typedElement.textContent = 'Web Developer & Full-Stack Developer';
     return;
   }
 
   new Typed('#typed', {
     strings: [
-      'Web Developer.',
-      'UI/UX Enthusiast.',
-      'Frontend Builder.'
+      'Web Developer',
+      'Full-Stack Developer',
+      'Web Developer &amp; Full-Stack Developer'
     ],
     typeSpeed: 60,
     backSpeed: 35,
-    backDelay: 1600,
-    loop: true
+    backDelay: 1800,
+    startDelay: 400,
+    loop: true,
+    showCursor: true,
+    cursorChar: '|'
   });
 }
 

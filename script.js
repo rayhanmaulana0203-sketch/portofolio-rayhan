@@ -6,7 +6,24 @@ function initScript() {
     };
     refreshIcons();
 
-    // Hero role badge — static, no typed.js needed
+    // Hero role typewriter animation
+    const typedElement = document.getElementById('typed');
+    if (typedElement && typeof Typed !== 'undefined') {
+        new Typed('#typed', {
+            strings: [
+                'Web Developer',
+                'Full-Stack Developer',
+                'Web Developer &amp; Full-Stack Developer'
+            ],
+            typeSpeed: 60,
+            backSpeed: 35,
+            backDelay: 1800,
+            startDelay: 400,
+            loop: true,
+            showCursor: true,
+            cursorChar: '|'
+        });
+    }
 
     // Mobile navigation toggle
     const menuBtn = document.getElementById('menu-btn');

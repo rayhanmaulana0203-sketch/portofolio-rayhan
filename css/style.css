@@ -383,12 +383,34 @@ a:focus-visible, button:focus-visible {
 /* --------------------------------------------------------------------------
    6. ABOUT SECTION & PROFILE CARD
    -------------------------------------------------------------------------- */
-/* Hero role badge (replaces typed.js) */
+.hero-role-wrapper {
+    display: inline-flex;
+    align-items: center;
+    min-height: 1.4em;
+    position: relative;
+}
+
 .hero-role-badge {
     display: inline-block;
     color: var(--brand-lime);
     font-weight: 800;
     letter-spacing: -0.01em;
+    text-shadow: 0 0 20px rgba(180, 230, 72, 0.35);
+}
+
+.typed-cursor {
+    color: var(--brand-lime);
+    font-weight: 700;
+    font-size: 1.1em;
+    line-height: 1;
+    margin-left: 2px;
+    opacity: 1;
+    animation: typedBlink 0.8s infinite;
+}
+
+@keyframes typedBlink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
 }
 
 .about-photo-card {
